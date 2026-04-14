@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.page-container {
+  text-align: center;
+  margin-top: 60px;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 320px;
+  padding: 12px;
+  font-size: 20px;
+  border: 1px solid gray;
+}
+
+button {
+  padding: 12px 18px;
+  font-size: 20px;
+  border: 1px solid gray;
+  background-color: #f2f2f2;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e6e6e6;
+}
+
+#loadingMessage {
+  display: none;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* TABLE STYLING (matches example look) */
+#resultsTable {
+  display: none;
+  margin: 20px auto;
+  min-width: 600px;
+  border-collapse: collapse;
+  font-family: "Times New Roman", serif;
+}
+
+/* REMOVE ALL BORDERS */
+#resultsTable th,
+#resultsTable td {
+  border: none;
+  padding: 6px 12px;
+  font-size: 18px;
+}
+
+/* Header styling */
+#resultsTable th {
+  font-weight: bold;
+  text-align: left;
+  padding-bottom: 10px;
+}
+
+/* Align columns nicely */
+#resultsTable td:first-child {
+  width: 70%;
+  text-align: left;
+}
+
+#resultsTable td:last-child {
+  width: 30%;
+  text-align: left;
+}

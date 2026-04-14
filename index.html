@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 7</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="page-container">
+      <h1>Book Search</h1>
+
+      <form id="searchForm">
+        <input
+          type="text"
+          id="bookInput"
+          placeholder="Enter book title..."
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <p id="loadingMessage">Loading...</p>
+
+      <table id="resultsTable">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Author(s)</th>
+          </tr>
+        </thead>
+        <tbody id="resultsBody"></tbody>
+      </table>
+    </div>
+  </body>
+</html>
